@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFD54F"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Barra superior: Selector de personaje y monedas -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingBottom="12dp">
+
+        <Button
+            android:id="@+id/btnSwitchEd"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:backgroundTint="#4CAF50"
+            android:fontFamily="@font/retro_font"
+            android:text="EDDY"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/txtCoins"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:fontFamily="@font/retro_font"
+            android:text="25¢ x 3"
+            android:textColor="#3E2723"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <!-- Pantalla principal estilo consola 8-bits -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#263238"
+        android:padding="8dp">
+
+        <ImageView
+            android:id="@+id/imgBackground"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:src="@drawable/bg_culdesac" />
+
+        <ImageView
+            android:id="@+id/imgCharacter"
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:layout_gravity="center"
+            android:contentDescription="Personaje 8 bits"
+            android:src="@drawable/anim_eddy_idle" />
+
+        <TextView
+            android:id="@+id/txtMoodBubble"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|center_horizontal"
+            android:layout_marginTop="12dp"
+            android:background="#FFFFFF"
+            android:fontFamily="@font/retro_font"
+            android:padding="8dp"
+            android:text="¡Dame un rompequijadas!"
+            android:textColor="#000000"
+            android:textSize="10sp" />
+    </FrameLayout>
+
+    <!-- Barras de estado visuales -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="#FFF8E1"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/retro_font"
+            android:text="ANTOJO (ROMPEQUIJADAS)"
+            android:textColor="#D84315"
+            android:textSize="10sp" />
+
+        <ProgressBar
+            android:id="@+id/barHunger"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="20dp"
+            android:max="100"
+            android:progress="80"
+            android:progressTint="#FF5722" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="@font/retro_font"
+            android:text="DIVERSIÓN (ESTAFAS)"
+            android:textColor="#1565C0"
+            android:textSize="10sp" />
+
+        <ProgressBar
+            android:id="@+id/barFun"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="20dp"
+            android:max="100"
+            android:progress="70"
+            android:progressTint="#2196F3" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="@font/retro_font"
+            android:text="ENERGÍA Y LIMPIEZA"
+            android:textColor="#2E7D32"
+            android:textSize="10sp" />
+
+        <ProgressBar
+            android:id="@+id/barEnergy"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="20dp"
+            android:max="100"
+            android:progress="90"
+            android:progressTint="#4CAF50" />
+    </LinearLayout>
+
+    <!-- Botones de acción táctiles grandes -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnFeed"
+            android:layout_width="0dp"
+            android:layout_height="68dp"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:backgroundTint="#E64A19"
+            android:fontFamily="@font/retro_font"
+            android:text="DULCE"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/btnPlay"
+            android:layout_width="0dp"
+            android:layout_height="68dp"
+            android:layout_marginHorizontal="6dp"
+            android:layout_weight="1"
+            android:backgroundTint="#1976D2"
+            android:fontFamily="@font/retro_font"
+            android:text="ESTAFA"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/btnClean"
+            android:layout_width="0dp"
+            android:layout_height="68dp"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:backgroundTint="#388E3C"
+            android:fontFamily="@font/retro_font"
+            android:text="BAÑO"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp" />
+    </LinearLayout>
+</LinearLayout>
